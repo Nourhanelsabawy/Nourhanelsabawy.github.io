@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nourhan Elsabawy</title>
+<meta name="description" content="Nourhan Elsabawy, Data Analytics Engineer in Cairo. B.Sc. in Artificial Intelligence, co-author of four peer-reviewed papers.">
+<meta name="theme-color" content="#111113">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%8A%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#111113; --fg:#e7e7ea; --muted:#9b9ba5; --rule:#2a2a30; --panel:#1a1a1e; --accent:#7db4ff;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#fbfbfc; --fg:#1b1b1f; --muted:#62626c; --rule:#dcdce2; --panel:#f1f1f4; --accent:#1c5fd6;
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"]{
+  --bg:#fbfbfc; --fg:#1b1b1f; --muted:#62626c; --rule:#dcdce2; --panel:#f1f1f4; --accent:#1c5fd6;
+  color-scheme: light;
+}
+:root[data-theme="dark"]{
+  --bg:#111113; --fg:#e7e7ea; --muted:#9b9ba5; --rule:#2a2a30; --panel:#1a1a1e; --accent:#7db4ff;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--fg);
+  font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+a{color:var(--accent); text-decoration:none; text-underline-offset:3px}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:3px}
+.wrap{max-width:720px; margin:0 auto; padding:0 22px}
+header{padding:26px 0 18px; border-bottom:1px solid var(--rule)}
+header .wrap{display:flex; align-items:baseline; justify-content:space-between; gap:16px; flex-wrap:wrap}
+.brand{font-size:1.15rem; font-weight:650; color:var(--fg); letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+nav{display:flex; gap:18px; align-items:baseline; font-size:.95rem; color:var(--muted)}
+nav a{color:var(--fg)}
+nav .sep{color:var(--muted)}
+#theme{
+  background:none; border:0; padding:0; font:inherit; color:var(--fg); cursor:pointer;
+}
+#theme:hover{color:var(--accent)}
+main.wrap{padding-top:34px; padding-bottom:20px}
+h1{margin:0 0 18px; font-size:2rem; letter-spacing:-.02em; line-height:1.2}
+h2{margin:44px 0 14px; font-size:1.45rem; letter-spacing:-.015em; line-height:1.25}
+h3{margin:0; font-size:1.02rem; line-height:1.4}
+p{margin:0 0 16px}
+.about{display:flex; gap:22px; align-items:center}
+.photo{flex:0 0 132px; width:132px; height:132px; border-radius:50%; overflow:hidden; background:var(--panel); border:1px solid var(--rule); position:relative}
+.photo img{width:100%; height:100%; object-fit:cover; display:block; position:relative; z-index:1}
+.photo .initials{position:absolute; inset:0; display:grid; place-items:center; font-size:2.4rem; font-weight:650; color:var(--muted); letter-spacing:.02em}
+.links{display:flex; flex-wrap:wrap; gap:6px 18px; margin:6px 0 0; padding:0; list-style:none; font-size:.95rem}
+.query{
+  margin:26px 0 0; padding:14px 18px; background:var(--panel); border:1px solid var(--rule); border-radius:6px;
+  font:.88rem/1.7 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; overflow-x:auto;
+}
+.query .kw{color:var(--accent)}
+.query .k{color:var(--muted); display:inline-block; min-width:6ch}
+.query .row{white-space:nowrap}
+.pub{margin:0 0 20px}
+.pub .authors{color:var(--muted); font-size:.95rem; margin-top:2px}
+.pub .authors b{color:var(--fg); font-weight:600}
+.pub .venue{color:var(--muted); font-size:.95rem; font-style:italic}
+.job{margin:0 0 20px}
+.job .meta{color:var(--muted); font-size:.95rem}
+.job p{margin:4px 0 0; font-size:.98rem}
+.edu{margin:0 0 14px}
+.edu .meta{color:var(--muted); font-size:.95rem}
+ol.pubs{padding-left:1.3em; margin:0}
+ol.pubs li{padding-left:.3em}
+ol.pubs li::marker{color:var(--muted)}
+footer{border-top:1px solid var(--rule); margin-top:40px; padding:20px 0 34px; color:var(--muted); font-size:.9rem}
+@media (max-width:560px){
+  body{font-size:16px}
+  .about{flex-direction:column}
+  h1{font-size:1.7rem}
+}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Nourhan Elsabawy</a>
+    <nav aria-label="Main">
+      <a href="#top">About</a><span class="sep">/</span>
+      <a href="resume.pdf">Resume</a><span class="sep">/</span>
+      <button id="theme" type="button" aria-label="Switch colour theme">☼ Light</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+  <h1>About Me</h1>
+
+  <div class="about">
+    <div class="photo">
+      <img src="photo.jpg" alt="Nourhan Elsabawy" onerror="this.remove()">
+      <div class="initials" aria-hidden="true">NE</div>
+    </div>
+    <div>
+      <ul class="links" aria-label="Contact and profiles">
+        <li><a href="mailto:nourhanelsabawy@gmail.com">Email</a></li>
+        <li><a href="https://github.com/Nourhanelsabawy">GitHub</a></li>
+        <li><a href="https://linkedin.com/in/nourhan-mohamed-elsabawy">LinkedIn</a></li>
+        <li><a href="https://medium.com/@nourhanelsabawy">Medium</a></li>
+        <li><a href="https://kaggle.com/nourhanelsabawy">Kaggle</a></li>
+        <li><a href="https://www.researchgate.net/profile/Nourhan-Elsabawy">ResearchGate</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <p style="margin-top:22px">Hi! I’m Nourhan Elsabawy, a data analytics engineer based in Cairo. I graduated in Artificial Intelligence from Kafrelshikh University with an Excellent grade, and I’m an alumna of the Afretec Smart Systems Summer School at the American University in Cairo.</p>
+  <p>I build the data layer between source systems and the people who make decisions with it: pipelines, data models and dashboards. Alongside that work, I’ve co-authored four peer-reviewed papers on machine learning and medical image analysis, including one on explainable self-supervised learning in <em>Scientific Reports</em>.</p>
+  <p>I’m currently a Data Analytics Engineer at Nile Projects &amp; Trading. Before that, I worked at 4Sale, Kuwait’s classifieds platform, where I led the migration of more than 30 dashboards from Looker to Tableau.</p>
+
+  <div class="query" role="img" aria-label="Summary: role Data Analytics Engineer, stack dbt, Snowflake, Tableau, Power BI, city Cairo">
+    <div class="row"><span class="kw">SELECT</span> * <span class="kw">FROM</span> nourhan;</div>
+    <div class="row"><span class="k">role</span> Data Analytics Engineer</div>
+    <div class="row"><span class="k">stack</span> dbt, Snowflake, Tableau, Power BI, Python, SQL</div>
+    <div class="row"><span class="k">city</span> Cairo, Egypt</div>
+  </div>
+
+  <h2 id="publications">Publications</h2>
+  <ol class="pubs">
+    <li class="pub">
+      <h3><a href="https://www.nature.com/articles/s41598-025-15604-6">Explainable Self-Supervised Learning for Medical Image Diagnosis Based on DINO V2 Model and Semantic Search</a></h3>
+      <div class="authors">Alaa Hussien, Abdelkareem Elkhateb, Mai Saeed, <b>Nourhan M. Elsabawy</b>, Alaa Ebraheem Elnakeeb, and Nora Elrashidy.</div>
+      <div class="venue">Scientific Reports 15(1), 32174. Nature Publishing Group, 2025.</div>
+    </li>
+    <li class="pub">
+      <h3><a href="https://books.google.com/books?hl=en&amp;lr=&amp;id=hw_NEQAAQBAJ&amp;oi=fnd&amp;pg=PA28&amp;dq=info:IGcqp_AhCYIJ:scholar.google.com&amp;ots=z-1iHX-QW_&amp;sig=Q5IR96EbzVsj6-qPTbJIBI0RF7I">Leverage Dinov2 on Parasitic Egg Detection</a></h3>
+      <div class="authors">Nora El-Rashidy, Abdelkareem Elkhateb, Alaa Hussien, Mai Menisy, Alaa Elnakeeb, and <b>Nourhan Elsabawy</b>.</div>
+      <div class="venue">Intelligent Systems, Blockchain, and Communication Technologies (ISBCom25), Vol. 1, p. 28. Springer Nature, 2026.</div>
+    </li>
+    <li class="pub">
+      <h3><a href="https://ieeexplore.ieee.org/abstract/document/10950046/">Optimizing Medical Image Classification: Leveraging Advanced Segmentation Models for Enhanced Object Detection in Real-World Scenarios</a></h3>
+      <div class="authors">Nore Elrashidy, <b>Nourhan Mohamed Elsabawy</b>, Alaa Ebraheem Elnakeeb, Alaa Hussien, Mai Saeed Menisy, Abdelkareem Elkhateb, and Shaker El Sappagh.</div>
+      <div class="venue">2024 International Conference on Future Telecommunications and Artificial Intelligence (IC-FTAI), pp. 1–6. IEEE, 2024.</div>
+    </li>
+    <li class="pub">
+      <h3><a href="https://ieeexplore.ieee.org/abstract/document/10217633/">Ensemble Machine Learning for Breast Cancer Detection</a></h3>
+      <div class="authors"><b>Nourhan Elsabawy</b>, Alaa Elnakeeb, Mohammed Baher, and Nora Elrashidy.</div>
+      <div class="venue">2023 Intelligent Methods, Systems, and Applications (IMSA), pp. 321–326. IEEE, 2023.</div>
+    </li>
+  </ol>
+
+  <h2 id="experience">Experience</h2>
+  <div class="job">
+    <h3>Data Analytics Engineer, Nile Projects &amp; Trading</h3>
+    <div class="meta">Cairo · Part-time · Nov 2026 – present</div>
+    <p>Analyzing and maintaining data pipelines, building dashboards, and developing data models, with a reliable data layer behind reporting and business decisions.</p>
+  </div>
+  <div class="job">
+    <h3>Data Analytics Engineer, 4Sale International Co.</h3>
+    <div class="meta">Kuwait market, Cairo · Jun 2025 – Oct 2026</div>
+    <p>Built dbt models and a Snowflake medallion architecture, engineered Tableau dashboards for product, marketing and operations teams, and migrated 30+ dashboards from Looker to Tableau, saving about $50,000 a year.</p>
+  </div>
+
+  <h2 id="education">Education</h2>
+  <div class="edu">
+    <h3>B.Sc. in Artificial Intelligence (Bio-Artificial Intelligence), Kafrelshikh University</h3>
+    <div class="meta">2021 – Jun 2025 · GPA 3.82/4.0, Excellent · Research Assistant</div>
+  </div>
+
+  <h2 id="writing">Writing</h2>
+  <p>My writing is on <a href="https://medium.com/@nourhanelsabawy">Medium</a>. Code and projects are on <a href="https://github.com/Nourhanelsabawy">GitHub</a> and <a href="https://kaggle.com/nourhanelsabawy">Kaggle</a>.</p>
+  <p><a href="https://www.researchgate.net/profile/Nourhan-Elsabawy">View all publications on ResearchGate</a>.</p>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr">2026</span> Nourhan Elsabawy</div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('theme');
+  var saved=null;
+  try{saved=localStorage.getItem('theme');}catch(e){}
+  if(saved==='light'||saved==='dark'){root.setAttribute('data-theme',saved);}
+  function current(){
+    var t=root.getAttribute('data-theme');
+    if(t) return t;
+    return (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+  }
+  function label(){
+    btn.textContent = current()==='dark' ? '☼ Light' : '☾ Dark';
+    var m=document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content', current()==='dark' ? '#111113' : '#fbfbfc');
+  }
+  btn.addEventListener('click',function(){
+    var next=current()==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next);}catch(e){}
+    label();
+  });
+  label();
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
